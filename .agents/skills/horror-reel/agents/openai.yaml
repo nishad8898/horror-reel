@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hindi Horror Reel Studio"
+  short_description: "Pick a story, make a Hindi reel and resume any stage"
+  default_prompt: "Use $horror-reel to suggest five topics, wait for my pick and then produce the complete reel with covers and posting copy."
